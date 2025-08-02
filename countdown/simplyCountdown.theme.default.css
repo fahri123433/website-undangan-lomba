@@ -1,0 +1,56 @@
+.countdown {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  font-size: 2rem;
+  text-align: center;
+  padding: 20px;
+}
+
+.countdown div {
+  background-color: red;
+  padding: 16px;
+  border-radius: 12px;
+  flex: 1 1 40%;
+  margin: 0 8px;
+  min-width: 100px;
+}
+
+.countdown span {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.countdown small {
+  display: block;
+  font-size: 0.9rem;
+  color: #f8d7da;
+}
+
+/* Responsive untuk layar kecil */
+@media (max-width: 480px) {
+  .countdown {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 16px;
+  }
+
+  .countdown div {
+    width: 100%;
+    max-width: 200px;
+    margin: 0;
+    padding: 14px;
+  }
+
+  .countdown span {
+    font-size: 2.2rem;
+  }
+
+  .countdown small {
+    font-size: 0.85rem;
+  }
+}
